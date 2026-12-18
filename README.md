@@ -64,6 +64,18 @@ Keyboard controls can be changed in **Settings**.
 
 ## ▶️ How to run
 
+### Option 1: Download and play (easiest)
+
+1. Install **Java 22 or newer** (for example, [Eclipse Temurin](https://adoptium.net/)).
+2. Download **`RocketLearn-1.1.0.jar`** from the [latest release](https://github.com/mclianmalvar/RocketLearn/releases/latest).
+3. Double-click it, or run:
+
+```bash
+java -jar RocketLearn-1.1.0.jar
+```
+
+### Option 2: Build from source
+
 **Requirement:** JDK **22 or newer**. The controller support uses Java's Foreign Function & Memory API, which became final in Java 22. RocketLearn has no other libraries or dependencies.
 
 ```bash
@@ -72,7 +84,7 @@ git clone https://github.com/mclianmalvar/RocketLearn.git
 cd RocketLearn
 
 # 2. Compile
-javac -d out *.java
+javac -d out src/rocketlearn/*.java
 
 # 3. Run
 java -cp out rocketlearn.RocketLearn
@@ -85,6 +97,19 @@ To check a teacher's `questions.txt` for mistakes without opening the game:
 ```bash
 java -cp out rocketlearn.QuestionFile check
 ```
+
+---
+
+## 📁 Project structure
+
+| Path | What it is |
+|---|---|
+| `src/rocketlearn/RocketLearn.java` | Entry point and main game loop |
+| `src/rocketlearn/QuestionBank.java` | The built-in questions and their explanations |
+| `src/rocketlearn/Planet.java` | The destinations and their gameplay traits |
+| `src/rocketlearn/QuestionFile.java` | Loads a teacher's `questions.txt` |
+| `src/rocketlearn/ResultsExport.java` | Exports results for teachers |
+| `screenshots/` | Images used in this README |
 
 ---
 

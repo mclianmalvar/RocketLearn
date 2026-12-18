@@ -1,0 +1,20 @@
+# Build output
+out/
+build/
+dist/
+*.class
+*.jar
+*.exe
+
+# Player saves and local data written next to the game
+*.save
+*.csv
+questions_errors.txt
+
+# IDE and OS files
+.idea/
+*.iml
+.vscode/
+nbproject/
+.DS_Store
+Thumbs.db
