@@ -2,16 +2,26 @@
 
 **Learn Java by flying through the solar system.**
 
-RocketLearn is an educational space-shooter quiz game built in Java. Questions about programming appear on screen, the answers fall as asteroids, and you steer your rocket and shoot the right one. Answer well to travel from Mercury to Neptune, and finally face **The Star** and its fifty questions at the end of the journey.
+RocketLearn is an educational space-shooter quiz game built in Java. Questions about programming appear on screen, the answers fall as asteroids, and you steer your rocket and shoot the right one. Answer well to travel from Earth out across the solar system, and finally face **The Star** and its fifty questions at the end of the journey.
 
 It was built as a group project at **National University – Las Piñas**.
+
+---
+
+## 📸 Screenshots
+
+![RocketLearn main menu](screenshots/main-menu.png)
+
+| Shoot the right answer | Plan your route |
+|---|---|
+| ![Answer asteroids falling toward the rocket](screenshots/gameplay.png) | ![Select Level screen with the planets](screenshots/select-level.png) |
 
 ---
 
 ## ✨ Features
 
 - **Shoot the right answer.** Every question's choices fall as asteroids, each one randomly shaped and colored for the planet you're on.
-- **A journey across 9 destinations.** Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus and Neptune each have their own look and a gameplay twist (a shorter timer, heavier gravity, less friction and more), plus a space fact when you arrive. The Star waits at the end.
+- **A journey across 9 destinations.** Earth, Mars, Jupiter, Saturn, Uranus, Neptune, Venus and Mercury each have their own look and a gameplay twist (a shorter timer, heavier gravity, less friction and more), plus a space fact when you arrive. The Star waits at the end.
 - **81 built-in questions across 9 topics:** Programming Basics, Variables & Types, Operators, Conditionals, Switch Statements, Loops, Arrays, Flowcharts and Algorithms.
 - **Learn from mistakes.**
   - *Explain mode* shows why an answer was wrong.
